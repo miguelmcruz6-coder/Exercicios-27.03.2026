@@ -120,8 +120,8 @@ console.log();
 
 const listaNomes = ["Abigail", "Vitor", "Fernando", "Rafael", "Valentina"]
 
-for(let nome of listaNomes){
-    if(listaNomes[nome].startWith("V")){
+for(var nome of listaNomes){
+    if(nome.startsWith("V")){
         console.log(listaNomes[nome])
     }
 }
@@ -151,7 +151,7 @@ const lista = [2, 7, 3, 8, 10, 4]
 
 let soma1 = 0
 for(let i of lista){
-    soma1 += lista[i]
+    soma1 += i
 }
 console.log(`A média da lista será = ${soma / lista.length}`)
 
@@ -165,10 +165,11 @@ const listaDeNotas = [2, 7, 3, 8, 10, 4]
 
 let maior = 0
 for(let numero of listaDeNotas){
-    if(listaDeNotas[numero] > maior){
-        maior = listaDeNotas[numero]
+    if(numero > maior){
+        maior = numero
     }
 }
+console.log(`A maior nota da lista é ${maior}`)
 
 
 console.log();
